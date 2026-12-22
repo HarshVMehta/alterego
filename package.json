@@ -1,0 +1,11 @@
+{
+  "name": "alterego",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Run any command as the right Vercel, Render or GitHub account, without logging out.",
+  "type": "module",
+  "bin": { "alterego": "bin/alterego.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test \"test/*.test.js\"" }
+}
